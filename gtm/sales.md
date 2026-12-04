@@ -1,5 +1,12 @@
 # Sales Log
 
+Rollup as of 2026-12-04 (window 2026-11-28 to 12-04, Pipedrive, Stripe, Google Calendar; judgments by Claude, not AI Rob):
+
+- **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words, third week running. The 1-Week Trial form now records a "Why now" pick, but no date. One dated reason this week, in Tanja's summary only (X-Trading: own window profile lands early January).
+- **Standard 3 (Pull):** 2 of 7 held first meetings (29%): Sauna Boise asked the price; Sun System tried to sign up on the call. Goriller and Gartenlux have no notes. Bar: 60%.
+- **Standard 4 (Close rate):** November final 10 won of 39 (26%) with Beyond Yurt. December so far 0 of 2 real (Sun System, Lutsauna). Incremental count. Bar: 50%.
+- **Standard 5 (Cycle time):** Beyond Yurt 13 days (added Nov 14, won Nov 27). Bar: 14 days.
+
 Rollup as of 2026-11-27 (window 2026-11-21 to 27, Pipedrive and Stripe; judgments by Claude, not AI Rob):
 
 - **Standard 1 (Repeatable case study):** 0 why-now quotes in buyers' own words, second week running. ZONZ go-live "mid-February" and Goriller "renewing the configurator" are rep summaries only.
@@ -25,6 +32,17 @@ One row per call, newest first. "In their words" is only verbatim buyer text; a 
 
 | Date | Buyer | Pulled? | In their words | Fits case study? | Next step | Outcome | Cycle | Do differently |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | WF Mans, Gartenlux (Pipedrive 3433, Trial Intro, 28 min, Olga) | Not logged yet | form: "We want an experience to stand out" (pick-list) | v1.1 fits: terrace covers direct to homeowners, DE/NL showroom | none logged | Open | | Log his words and his date |
+| 2026-12-03 | Bryan Wiggins, Charlie Company (Pipedrive 3432) | No-show | form: "We are growing: new showroom or team" | v1.1 fits: deck contractor direct to homeowners | Re-book | Lost "No show" | | Tanja couldn't reach him twice before the demo |
+| 2026-12-03 | [Dan Lazar, HeroX](../deals/dan-herox/deal.md) (Leon) | Partial: asked if we can build for AirDomes, booked via his Calendly | not logged verbatim | No: commercial, $21k | Pilot proposal by Dec 11 | Open | | Ask what date the pilot has to be live |
+| 2026-12-03 | John, Phoenix Timber Buildings (Pipedrive 3443, existing customer, 90-day program intro, 40 min, Olga) | No: "decision within the week" (Olga) | not logged verbatim | v1.1 fits | Decision call Dec 7 | Open | | |
+| 2026-12-03 | [Serena Mariotto, Sun System](../deals/serena-sun-system-group/deal.md) (Trial go ahead, 42 min, Olga) | **Yes** then dropped: tried to sign up on the call | "a purchase with cancellation, not a trial" (quoted by Olga) | No: reseller | none | **Lost** "Price too high / commitment" | | Full scope and price before the trial call; card holder on the call |
+| 2026-12-02 | [Luc Vranckx, X-Trading](../deals/luc-x-trading/deal.md) (Tanja pre-call) | **Yes**: asked our price first | not verbatim; own profile lands "early January" (Tanja) | Trigger fits (losing his quoting tool); who doesn't (B2B) | Trial Intro Dec 7 | Open | | Get the January date in his words on the call |
+| 2026-12-01 / 03 | Johann Togac, Goriller (Pipedrive 3427, Leon, two calls) | Not logged | | TO CONFIRM | none logged | Open | | Log the calls |
+| 2026-12-01 | Jeff Brummer, Sauna Boise (Pipedrive 3424, Trial Intro, 25 min, Olga) | **Yes**: asked for the price by email after the call dropped | "very interested" (Olga's note) | TO CONFIRM: sauna seller, Boise | Close call, Dec 4 | Open | | Ask the date on the close call |
+| 2026-12-01 | Joshua Kohler, RST Sonnensegel (Pipedrive 3414, Trial Intro, 43 min, Olga) | No | "really impressed" (Olga's note); volume "really low" | No: sells to architects | Trial plan Dec 7 | Open | | |
+| 2026-11-30 | [Serena Mariotto, Sun System](../deals/serena-sun-system-group/deal.md) (Trial Intro, 36 min, Olga) | Not yet | | No: reseller | Trial go ahead Dec 3 | see Dec 3 | | |
+| 2026-11-27 | [Tao Hulin, Beyond Yurt](../deals/tao-beyond-yurt/deal.md) (quote) | **Yes**, signed | not logged | v1 fits | Handover | **Won**: $3,267 (Pipedrive); not in Stripe yet | 13 days | Save why now at kickoff |
 | 2026-11-27 | Kenny Brock, Först (Pipedrive 3259, Leon) | No | not logged; "They are going to develop their own custom solution." (Leon's note) | No: €24k, larger build | none | Lost "Chose competitor" | | Get the decision date in their words earlier |
 | 2026-11-25 | [Noel Cassells and Karen, Concept Modular](../deals/noel-concept-modular/deal.md) (follow-up, 15 min) | **Yes**, paid on the call | not logged verbatim (Fathom summary: proceed "contingent on a fully customized configurator") | v1.1 on paper: 2025 brand, social ads | Setup meeting Nov 26 | **Won**: $870 setup + $297/mo (Stripe) | 15 days | Ask and save why now at kickoff |
 | 2026-11-25 | Baptist Gilson, Betaco (Pipedrive 3410, demo) | No | "we don't really need it" (Olga's notes, opening stance) | No: B2B furniture | none | Lost "No decision" Nov 26 | | Outbound reply to "could be interesting" isn't demand; qualify on a call first |

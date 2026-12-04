@@ -1,5 +1,5 @@
 ---
-stage: prospect
+stage: customer
 pull: yes
 ---
 
@@ -23,8 +23,9 @@ pull: yes
 
 **PULL score:** Pain 2 · Urgency 2 (pulled his own demo forward) · Leverage 3 · Longevity 2 · **9/12**
 
-## Account (checked 2026-11-20)
-- **Pays:** nothing yet. Stage Confirmed, $6,000 in Pipedrive.
+## Account (checked 2026-12-04)
+- **Pays:** won in Pipedrive 2026-11-27, $3,267. Not in Stripe by 2026-12-04 (no new subscription since Concept Modular). **TO CONFIRM:** how and when he is billed.
+- **Cycle:** 13 days, deal added 2026-11-14 to won 2026-11-27.
 
 ## Timeline
 - 2026-11-14: ad, booking, WhatsApp qualification with Ajda. Demo moved to Nov 18 at his request.
@@ -32,3 +33,4 @@ pull: yes
 - 2026-11-19: asked us to avoid his competitor and keep him out of our marketing without written consent.
 - 2026-11-23: still Confirmed in Pipedrive, next activity due 2026-11-24. No new notes since 2026-11-19.
 - 2026-11-25: WhatsApp: "Apologies for the radio silence... I will sign everything and get that done as soon as I get a sec. Still here, still ready to go 👍🏼". Not signed by 2026-11-27; Olga checking in daily.
+- 2026-11-27: opened the quote 5 times between 10:17 and 10:42 CET, then won in Pipedrive ($3,267, Olga). AE handover document created the same morning. Why now still not in his own words.
