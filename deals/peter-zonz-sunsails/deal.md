@@ -33,3 +33,4 @@ pull: yes
 - Next: demo Tue 2026-11-24 09:00 CET with Olga, price first.
 - 2026-11-24: demo with Olga (38 min). B2C price $870 setup + $297/mo, setup waived on annual prepay. Wants to launch mid-February 2027 (Olga's summary; we suggested December). ~100-dealer network needs a CEO call. Follow-up email Nov 25.
 - 2026-11-26: "pergolas out of the picture, shade sails are possibly a go" (Olga's note). Close task Dec 3.
+- 2026-12-02: follow-up email 1 marked sent (Olga). 2026-12-04: "Close" and "Get back to him re webshop" tasks (due Dec 3) still open. No reply logged from Peter since Nov 26.

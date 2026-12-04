@@ -11,3 +11,10 @@ TO CONFIRM with Leon. Working proposal: the configurator is live and the custome
 - 122 customers evaluated; 70 flagged at score 40+. Fleet acting change: -14% (seasonal slowdown across all customers).
 - Paying customers (MRR > 0) flagged quiet or dormant: Glass Extensions Company, MEDIA CREW, Lumbix Solutions, Alux Group, Brustor US, SALU Systems, Defro, New Timber Spaces, Nobaniq, OSS Containers, Pristine Patio, Rivasola, Royal Team Plus, Sonne ins Haus.
 - Recent wins already quiet: Pristine Patio (won 2026-09-10, dormant), Alux Group (won 2026-11-12, quiet), Phoenix Timber Buildings (won 2026-07-27, quiet).
+
+## 2026-12-04 update (Stripe, SQ Hive to 2026-11-29)
+
+- MRR $35,430 on Nov 26 to $33,230 on Dec 4 (-$2,200). Lakeland Verandas (RVV Trading) down $1,000 on Nov 27, Lusisol down $200 on Nov 27, D&I Window Solutions ended on Nov 30 (-$1,000). No new subscription in Stripe this week.
+- SQ Hive had Lakeland and Lusisol in "buyers-stopped" (inquiries fell from ~16 and ~8 a week to under 2) before they downgraded.
+- SALU Systems (leaving 2026-12-19, €518/mo) in their own words, 2026-12-03, replying to an outbound email: "The reason we decided to leave is that we found the same value for less money."
+- Paying customers at risk in SQ Hive now: MEDIA CREW, Lumbix, SALU, Brustor US, New Timber Spaces, Nobaniq, OSS Containers, Pristine Patio, Rivasola, Royal Team Plus, Lusisol, Glass Extensions, Lakeland, Outdoor Modular Spaces, Procam (15).
