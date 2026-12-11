@@ -1,5 +1,5 @@
 ---
-stage: prospect
+stage: lost
 pull: yes
 ---
 
@@ -22,9 +22,12 @@ pull: yes
 | **L** · Ask the supplier per quote | Prices change daily, supplier won't share the sheet | Tanja's summary |
 | **L** · Custom-built app | His partners are having one built in Pakistan | Tanja's summary |
 
-## Account (checked 2026-12-04)
-- **Pays:** nothing. Open, $6,000 in Pipedrive.
+## Account (checked 2026-12-11)
+- **Pays:** nothing. Lost in Pipedrive 2026-12-09, reason "No decision". Check-in task Dec 21.
 
 ## Timeline
 - 2026-12-01: booked from a Meta ad. Encharge HOT 2026-12-02.
 - 2026-12-02: Tanja's call. Price asked first. Trial Intro booked Mon 2026-12-07 12:30 UTC with Olga.
+- 2026-12-07: personalized demo built (ramapro.salesqueze.com, aluminium windows).
+- 2026-12-09: Trial Intro with Olga (25 min, Fathom). Problem as summarized: Chinese supplier quotes by Excel, so he goes back to the office after every site visit; prices move with aluminium. Belgian market "waiting" on government budget. Offered $297/mo + $870 setup, or $3,267/yr. He will talk to his two partners, decision in 1 to 2 weeks. The early-January date from Tanja's call is not in the summary.
+- 2026-12-09: marked lost "No decision" the same evening (Olga: "3 partners, check in re decision"). Check-in Dec 21.

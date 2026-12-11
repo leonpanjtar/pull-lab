@@ -28,3 +28,5 @@ pull: partial
 - 2026-11-27: Dan: they built a fabric configurator themselves; asked if we can do one for AirDomes.
 - 2026-12-03: call with Leon (Pipedrive note says Dec 4; calendar says Dec 3, 15:00 CET). Personalized AirDome configurator shown. 3-month pilot offered. NDA, then drawings and price logic.
 - Next: Leon sends the pilot proposal by Fri 2026-12-11.
+- 2026-12-07: Leon sent Dan the AirDome demo configurator link (Pipedrive task done).
+- 2026-12-11: pilot proposal still open in Pipedrive on review day (due today). Open question in the task: pilot length 3 months (deal) or 30 days (offer.md). Call proposed Wed 2026-12-16.

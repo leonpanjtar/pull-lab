@@ -1,5 +1,12 @@
 # Sales Log
 
+Rollup as of 2026-12-11 (window 2026-12-05 to 12-11, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
+
+- **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words, fourth week running. 4 dates in rep or Fathom summaries (Designer Shade January launch, Rolltec March/April season, One Pool Jan 4 new hire, Plusgrad trial Dec 21), all pointing later, not now.
+- **Standard 3 (Pull):** 1 of 7 held first meetings (14%): ASU Awning. Partial: Pergosolar (boss said yes to testing, Carlo took homework), Plusgrad (set trial start Dec 21 himself). Bar: 60%.
+- **Standard 4 (Close rate):** December 1 won of 7 real (14%). Phoenix Timber is an add-on for an existing customer. Bar: 50%.
+- **Standard 5 (Cycle time):** Phoenix Timber 7 days (deal added Dec 3, won Dec 10). Bar: 14 days.
+
 Rollup as of 2026-12-04 (window 2026-11-28 to 12-04, Pipedrive, Stripe, Google Calendar; judgments by Claude, not AI Rob):
 
 - **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words, third week running. The 1-Week Trial form now records a "Why now" pick, but no date. One dated reason this week, in Tanja's summary only (X-Trading: own window profile lands early January).
@@ -32,6 +39,14 @@ One row per call, newest first. "In their words" is only verbatim buyer text; a 
 
 | Date | Buyer | Pulled? | In their words | Fits case study? | Next step | Outcome | Cycle | Do differently |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | Jan-Michel Winzer, Plusgrad (Pipedrive 3445, Trial Intro, 77 min, Olga) | Partial: set his own trial start, Dec 21 | not logged verbatim; 20 to 30 inquiries a month, ~20 hours a month on drawings (Fathom summary) | v1.1 partly: saunas direct to homeowners, no ads mentioned | Meeting Dec 16 09:00 with his IT partner | Open | | Ask what happens if it's not live by spring |
+| 2026-12-09 | [Luc Vranckx, X-Trading](../deals/luc-x-trading/deal.md) (Trial Intro, 25 min, Olga) | No: partners decide in 1 to 2 weeks | not logged verbatim | No: B2B | Check in Dec 21 | **Lost** "No decision" same day | | The January date from Tanja's call never came up |
+| 2026-12-09 | [Oleg Riabtsev, Rolltec](../deals/oleg-rolltec/deal.md) (Trial Intro, 73 min, Leon + Olga) | No | not verbatim; "no pilot before season, March/April 2027" (call note) | No: dealer network, no prices to homeowners | Pilot description + pricing; call Ben | Open | | Let Ben ask his question |
+| 2026-12-09 | [Carlo Ceolan, Pergosolar](../deals/carlo-pergosolar/deal.md) (Trial Intro, 38 min, Leon) | Partial: boss said yes to testing; took homework | not verbatim; "Many leads, qualifying takes too long" (Leon's note) | Partly: homeowners, but keeps own quoting | Price ranges in, link to 10 inquiries; check in Dec 11 | Trial | | Ask the date |
+| 2026-12-08 | Richard Ruhmann, Hanson Buildings (Pipedrive 3438, Trial Intro, 34 min, Olga) | No | not verbatim; ~500 inquiries a month, ~20% convert (Fathom summary) | Partly: D2C garages, wants an internal tool | Follow-up Dec 10 cancelled (sick); reschedule | Open | | |
+| 2026-12-07 | Andrew Wernick, Designer Shade (Pipedrive 3441, Trial Intro, 16 min, Olga) | No: "I'm all good for the moment, I'll get back to you" (Olga, Dec 10) | not verbatim; new residential business launches January 2027 (Fathom summary) | v1.1 fits: entering a market | Check in Dec 15 | Open | | His January launch is a date: ask what has to be live before it |
+| 2026-12-05 | [Lazaro Santos, ASU Awning](../deals/lazaro-asu-awning/deal.md) (demo, Olga) | **Yes**: wants to start, pushed for a smaller first offer | not verbatim; "really wants to start" (Olga) | v1.1 fits: direct to homeowners, Meta ads | Payment link (Olga waiting on his confirm) | Open, quote opened 2x Dec 10/11 | 53 days so far | Send the link, don't wait for a reply first |
+| 2026-12-04 | Emre Yalcin, My-Garden (Pipedrive 3434, Trial Intro, 81 min, Olga) | No | not verbatim; 100 to 200 quotes a month, 20 to 40% reached on follow-up (Fathom summary) | v1.1 fits | none | **Lost** "Already has a free configurator and a process, not ready to spend" (Olga) | | |
 | 2026-12-04 | WF Mans, Gartenlux (Pipedrive 3433, Trial Intro, 28 min, Olga) | Not logged yet | form: "We want an experience to stand out" (pick-list) | v1.1 fits: terrace covers direct to homeowners, DE/NL showroom | none logged | Open | | Log his words and his date |
 | 2026-12-03 | Bryan Wiggins, Charlie Company (Pipedrive 3432) | No-show | form: "We are growing: new showroom or team" | v1.1 fits: deck contractor direct to homeowners | Re-book | Lost "No show" | | Tanja couldn't reach him twice before the demo |
 | 2026-12-03 | [Dan Lazar, HeroX](../deals/dan-herox/deal.md) (Leon) | Partial: asked if we can build for AirDomes, booked via his Calendly | not logged verbatim | No: commercial, $21k | Pilot proposal by Dec 11 | Open | | Ask what date the pilot has to be live |
