@@ -1,5 +1,5 @@
 ---
-stage: prospect
+stage: lost
 pull: yes
 ---
 
@@ -34,3 +34,5 @@ pull: yes
 - 2026-11-24: demo with Olga (38 min). B2C price $870 setup + $297/mo, setup waived on annual prepay. Wants to launch mid-February 2027 (Olga's summary; we suggested December). ~100-dealer network needs a CEO call. Follow-up email Nov 25.
 - 2026-11-26: "pergolas out of the picture, shade sails are possibly a go" (Olga's note). Close task Dec 3.
 - 2026-12-02: follow-up email 1 marked sent (Olga). 2026-12-04: "Close" and "Get back to him re webshop" tasks (due Dec 3) still open. No reply logged from Peter since Nov 26.
+- 2026-12-07: note on webshop integration (their webshop has an API; Stripe checkout from the quote is an option). Call/email "get back to him re webshop" done Dec 8.
+- 2026-12-10: **Lost.** His words (Pipedrive note): "I am in the process of selling my company. Consequently, any decisions to be made will depend on the new buyer."

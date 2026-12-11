@@ -1,6 +1,6 @@
 # Pipeline
 
-As of 2026-12-04. SaleSqueze is a small contract (~$6k first year), so the bar is 15 first meetings a week (bar from the repo's sample, not confirmed by AI Rob).
+As of 2026-12-11. SaleSqueze is a small contract (~$6k first year), so the bar is 15 first meetings a week (bar from the repo's sample, not confirmed by AI Rob).
 
 ## Top-line (all channels combined)
 
@@ -8,6 +8,7 @@ Newest week first. First meetings before 2026-11-14 were not counted on this fir
 
 | Week ending | First meetings | Bar | With demand and a fit | New customers (Pipedrive won) | Notes |
 |---|---|---|---|---|---|
+| 2026-12-11 (Dec 5 to 11) | 7 held of 11 booked (ASU Awning, Designer Shade, Hanson Buildings, Pergosolar, Rolltec, X-Trading, Plusgrad); 3 no-shows (Shamrock, Hardscapes, American Door of Wausau); One Pool pushed to Jan 4. SunSauna running at review time | 15 · miss | 0 why-now with a date in buyers' words; 4 dates in rep/AI summaries, all January or later. 1 pulled (ASU Awning) | 1 (Phoenix Timber, existing customer, 90-day program $4,000, Dec 10; not a new logo) | 4 real losses: Sauna Boise ("not ICP, small seller"), ZONZ (selling his company), My-Garden ("not ready to spend"), X-Trading (partners, no decision). Stripe not connected |
 | 2026-12-04 (Nov 28 to Dec 4) | 7 held of 10 booked (Sun System, Goriller, RST, Sauna Boise, Phoenix Timber, HeroX, Gartenlux); Charlie Company no-show, Cambridge rescheduled, Ventri cancelled. My-Garden running at review time. 7 Trial Intros booked Dec 7 to 10 | 15 · miss | 0 why-now with a date in buyers' words; 2 pulled (Sauna Boise, Sun System) | 1 (Beyond Yurt Nov 27, $3,267, not in Stripe yet) | First week of the 1-Week Trial. Sun System lost at the card step. MRR -$2,200 from existing customers (Lakeland Verandas, D&I Window Solutions, Lusisol) |
 | 2026-11-27 (Nov 21 to 27) | 2 held of 4 booked (ZONZ, Betaco); 2 no-shows (Nebraska Backyard, Systore). US Thanksgiving week. 6 Trial Intros booked for Nov 30 to Dec 4 | 15 · miss | 0 why-now in buyers' words; Concept Modular paid | 2 (Garador Nov 24, $14,000, not in Stripe yet; Concept Modular Nov 25, $870 + $297/mo) | 6 real losses, 5 of them "not now" (Ruby UK, BEMANI, Betaco, Ready Nest, DFW Custom Sauna) plus Först building its own. Team moving to a personalized one-week trial (Nov 24) |
 | 2026-11-23 (off-schedule, Nov 17 to 23) | 7 held of 12 booked, 5 no-shows (Pipedrive activities). No first demo held Nov 20 to 23; Nebraska Backyard no-show Nov 23 | 15 · miss | Same 4 v1 pulls; ZONZ (v1.1 situation) pulled on Tanja's pre-call | 2 (Bespoke Nov 19, My Retreat Nov 20 in Stripe) | Celtic Garden Homes lost to a cheaper competitor; Homestead still not reopened; ~10 stale deals closed out Nov 23 |
@@ -47,6 +48,8 @@ Newest week first. First meetings before 2026-11-14 were not counted on this fir
 
 ## Notes on what is working
 
+- 2026-12-11: December to date 1 won of 7 real opportunities (14%): Phoenix Timber won (an add-on for an existing customer); lost Sun System, Lutsauna, Sauna Boise, ZONZ, My-Garden, X-Trading. Of 7 first demos this week, the only one that pulled (ASU Awning) is the one that fits v1.1 best: sells direct to homeowners and runs Meta ads. The 4 that sell through dealers, showrooms or B2B (Rolltec, X-Trading, Hanson, Pergosolar) did not pull.
+- 2026-12-11: trial form still has no date field (checked CoverWorks and Mill Lane forms, Dec 9). Why-now picks: "Nothing special, I saw an ad" (2), "We pay for leads that do not convert" (1).
 - 2026-12-04: November closed at 10 won of 39 real opportunities (26%). December to date 0 of 2. First meetings 7 held, the most since counting started (Nov 14). Trial form "Why now" picks this week: stand out (2), growing (1), new product line (1), new website or ads (1). None gives a date.
 - 2026-12-04: Harvey (Leon's outbound) got one interested reply (Dan Lazar, HeroX, call held Dec 3) and one unsubscribe from a leaving customer (SALU Systems). Send counts not pulled.
 - 2026-11-27: close rate in November 9 won of 38 real opportunities (24%), incremental on the Nov 23 count (+2 won, +6 real losses). Q4: 15 of 68 (22%). 5 of 6 real losses this week gave a timing reason, not price.
