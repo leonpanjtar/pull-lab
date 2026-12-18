@@ -34,3 +34,4 @@ pull: yes
 - 2026-11-27: still lost, nothing sent (10 days). Olga drafted a check-in email (supplier transition, 3-month window, 7 to 14 day setup) as a Pipedrive task due 2026-12-01; Ajda has a re-engage call the same day.
 - 2026-12-04: still nothing sent (17 days). Olga's check-in email task (due 2026-12-01) and Ajda's re-engage call (2026-12-01) are both still open in Pipedrive.
 - 2026-12-11: still lost, nothing sent (24 days). Both Dec 1 tasks (Olga's check-in email, Ajda's re-engage call) still open, 10 days overdue. Fourth weekly review asking.
+- 2026-12-16: a win-back email task ("Dealers quoting on their own", Tanja) was created on the lost deal, still open on 2026-12-18. 31 days since Marcos asked for prices.

@@ -11,8 +11,8 @@ pull: yes
 - **Before us:** advertises only retractable awnings on Meta (residential), "because he doesn't have a system, he can't advertise more products" (Olga's summary). Commercial Google Ads start next year.
 - **Links:** Pipedrive deal 3319, Olga's demo notes 2026-12-05 and 2026-12-06.
 
-## PULL (latest read, 2026-12-11)
-- **Pulled?** Yes. On the demo he said several times he wants to start, then pushed for a smaller start he can afford (Olga: "he really wants to start"). Opened the revised quote twice, Dec 10 17:21 and Dec 11 02:22. Judged by Claude, not AI Rob.
+## PULL (latest read, 2026-12-18)
+- **Pulled?** Yes, then stalled on our side: he asked for a month's trial, we said no, he went quiet (Olga, 2026-12-15). On the demo he said several times he wants to start, then pushed for a smaller start he can afford (Olga: "he really wants to start"). Opened the revised quote twice, Dec 10 17:21 and Dec 11 02:22. Judged by Claude, not AI Rob.
 - **Fits the case study?** v1.1 (checked 2026-12-11): yes. Sells custom awnings direct to homeowners and pays for Meta ads.
 
 | | What it is | In their words |
@@ -22,7 +22,7 @@ pull: yes
 | **L** · Quote by hand | He sells everything himself | Olga's summary |
 | **L** · Price | "$1,000/month for 3 products is too much right now"; "not overpriced, just too much for his current size" | Olga's summary |
 
-## Account (checked 2026-12-11)
+## Account (checked 2026-12-18)
 - **Pays:** nothing yet. Open, $12,000 in Pipedrive.
 
 ## Timeline
@@ -31,3 +31,5 @@ pull: yes
 - 2026-12-09: revised pricing sent (Olga).
 - 2026-12-10: Olga offered yearly and monthly, "waiting for him to confirm in order to send the link". Task "Olga send link" open.
 - 2026-12-10/11: quote opened 2 times.
+- 2026-12-15: Olga: "No response on pricing and terms, he wanted a month trial, and then when denied no response." **TO CONFIRM** whether the payment link went out.
+- 2026-12-18: task for Leon due today: answer the $1k/mo objection (one product line = up to 3 models in one configurator), propose a signing call before Dec 23, no discount.
