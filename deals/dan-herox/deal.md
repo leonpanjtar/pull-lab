@@ -30,3 +30,6 @@ pull: partial
 - Next: Leon sends the pilot proposal by Fri 2026-12-11.
 - 2026-12-07: Leon sent Dan the AirDome demo configurator link (Pipedrive task done).
 - 2026-12-11: pilot proposal still open in Pipedrive on review day (due today). Open question in the task: pilot length 3 months (deal) or 30 days (offer.md). Call proposed Wed 2026-12-16.
+- 2026-12-11: pilot proposal task (3 months, success goals, price, NDA) marked done.
+- 2026-12-16: "Follow up call with Dan on pilot proposal" marked done, no note. Nothing on Leon's calendar for Dec 16 or 17. **TO CONFIRM** it happened.
+- 2026-12-18: task open for Leon: "Call with Dan was due 16 Dec. Pilot close date is 24 Dec. Book a signing call on a named day before 23 Dec. No discount."

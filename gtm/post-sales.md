@@ -27,3 +27,13 @@ TO CONFIRM with Leon. Working proposal: the configurator is live and the custome
 - Lusisol, in the account owner's call note: not getting a return, "don't have leads, since they don't do any marketing"; would like the 90-day program but has no budget.
 - Fleet-wide inquiries down 37% over the 13 weeks (seasonal).
 - Phoenix Timber (existing customer) bought the 90-day program, $4,000, 2026-12-10.
+
+## 2026-12-18 update (SQ Hive to 2026-12-13; Stripe not connected)
+
+- Stripe sign-in expired again, so no MRR. Not a zero.
+- Leaving: SALU Systems 2026-12-19 (€518/mo, competitor). Royal Team Plus 2026-12-26 (€499/mo, "built their own", no exit call). Royal Team's watch note says they decided to continue; SQ Hive still shows them leaving. **TO CONFIRM.**
+- Brustor US, call 2026-12-17: saw the new SalesHub and DealerHub, "a big improvement from older versions"; also looking at Salsita CPQ. At risk.
+- Glass Extensions: call planned Dec 14 to finish the configurator, then restart ads (free until 50k in sales).
+- Paying customers at risk in SQ Hive (13): MEDIA CREW, New Timber Spaces, Nobaniq, OSS Containers, Pristine Patio, Rivasola, Royal Team Plus, Glass Extensions, Lusisol, SALU, Lakeland, Outdoor Modular Spaces, Brustor US. Fleet inquiries down 40% over 13 weeks (seasonal).
+- New customer: SunSauna (won 2026-12-11, trial to Dec 21).
+

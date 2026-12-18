@@ -1,6 +1,6 @@
 # Pipeline
 
-As of 2026-12-11. SaleSqueze is a small contract (~$6k first year), so the bar is 15 first meetings a week (bar from the repo's sample, not confirmed by AI Rob).
+As of 2026-12-18. SaleSqueze is a small contract (~$6k first year), so the bar is 15 first meetings a week (bar from the repo's sample, not confirmed by AI Rob).
 
 ## Top-line (all channels combined)
 
@@ -8,6 +8,7 @@ Newest week first. First meetings before 2026-11-14 were not counted on this fir
 
 | Week ending | First meetings | Bar | With demand and a fit | New customers (Pipedrive won) | Notes |
 |---|---|---|---|---|---|
+| 2026-12-18 (Dec 12 to 18) | 3 held of 9 booked (Garden Build UK, Fluenet, Bastuspa); 4 no-shows (KE Outdoor Design, CoverWorks, Arthaus, ETS Christophe Roux); 2 cancelled (Mill Lane "after holidays", Brooke Bailey). SunSauna Trial Intro Dec 11 counted here (ran after last review) | 15 · miss | 1 why-now in a buyer's own words (KE Outdoor, email Dec 15: "finalizing my 2027 marketing budget"); 1 in a Fathom summary (Fluenet, site live February, before May season). Pulled: SunSauna | 1 (SunSauna, Dec 11, $8,034 in Pipedrive; signed the subscription link to start a 7-day trial, decision Dec 21) | 2 real losses: Designer Shade ("No decision"), Fluenet ("Wrong timing"). 4 pulled deals open and waiting on our next step: ASU, Pergosolar, Plusgrad, HeroX pilot ($28,434). Stripe not connected |
 | 2026-12-11 (Dec 5 to 11) | 7 held of 11 booked (ASU Awning, Designer Shade, Hanson Buildings, Pergosolar, Rolltec, X-Trading, Plusgrad); 3 no-shows (Shamrock, Hardscapes, American Door of Wausau); One Pool pushed to Jan 4. SunSauna running at review time | 15 · miss | 0 why-now with a date in buyers' words; 4 dates in rep/AI summaries, all January or later. 1 pulled (ASU Awning) | 1 (Phoenix Timber, existing customer, 90-day program $4,000, Dec 10; not a new logo) | 4 real losses: Sauna Boise ("not ICP, small seller"), ZONZ (selling his company), My-Garden ("not ready to spend"), X-Trading (partners, no decision). Stripe not connected |
 | 2026-12-04 (Nov 28 to Dec 4) | 7 held of 10 booked (Sun System, Goriller, RST, Sauna Boise, Phoenix Timber, HeroX, Gartenlux); Charlie Company no-show, Cambridge rescheduled, Ventri cancelled. My-Garden running at review time. 7 Trial Intros booked Dec 7 to 10 | 15 · miss | 0 why-now with a date in buyers' words; 2 pulled (Sauna Boise, Sun System) | 1 (Beyond Yurt Nov 27, $3,267, not in Stripe yet) | First week of the 1-Week Trial. Sun System lost at the card step. MRR -$2,200 from existing customers (Lakeland Verandas, D&I Window Solutions, Lusisol) |
 | 2026-11-27 (Nov 21 to 27) | 2 held of 4 booked (ZONZ, Betaco); 2 no-shows (Nebraska Backyard, Systore). US Thanksgiving week. 6 Trial Intros booked for Nov 30 to Dec 4 | 15 · miss | 0 why-now in buyers' words; Concept Modular paid | 2 (Garador Nov 24, $14,000, not in Stripe yet; Concept Modular Nov 25, $870 + $297/mo) | 6 real losses, 5 of them "not now" (Ruby UK, BEMANI, Betaco, Ready Nest, DFW Custom Sauna) plus Först building its own. Team moving to a personalized one-week trial (Nov 24) |
@@ -48,6 +49,8 @@ Newest week first. First meetings before 2026-11-14 were not counted on this fir
 
 ## Notes on what is working
 
+- 2026-12-18: December to date 2 won of 10 real opportunities (20%): Phoenix Timber, SunSauna won; lost Sun System, Lutsauna, Sauna Boise, ZONZ, My-Garden, X-Trading, Designer Shade, Fluenet. SunSauna went Trial Intro to signed link the same day (Dec 11) and had access by Dec 13. The 4 other buyers who said yes (ASU, Pergosolar, Plusgrad, HeroX) each have a next step owed by us, overdue 2 to 7 days. "Signing day before Dec 23, no discount" tasks were created on all open deals Dec 16 to 18.
+- 2026-12-18: no 1-Week Trial form came in this week, so the date field can't be checked. Tanja added ~50 BAU (building products, DE/PL) outbound deals Dec 15 to 17.
 - 2026-12-11: December to date 1 won of 7 real opportunities (14%): Phoenix Timber won (an add-on for an existing customer); lost Sun System, Lutsauna, Sauna Boise, ZONZ, My-Garden, X-Trading. Of 7 first demos this week, the only one that pulled (ASU Awning) is the one that fits v1.1 best: sells direct to homeowners and runs Meta ads. The 4 that sell through dealers, showrooms or B2B (Rolltec, X-Trading, Hanson, Pergosolar) did not pull.
 - 2026-12-11: trial form still has no date field (checked CoverWorks and Mill Lane forms, Dec 9). Why-now picks: "Nothing special, I saw an ad" (2), "We pay for leads that do not convert" (1).
 - 2026-12-04: November closed at 10 won of 39 real opportunities (26%). December to date 0 of 2. First meetings 7 held, the most since counting started (Nov 14). Trial form "Why now" picks this week: stand out (2), growing (1), new product line (1), new website or ads (1). None gives a date.

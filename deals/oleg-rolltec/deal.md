@@ -27,3 +27,5 @@ pull: no
 ## Timeline
 - 2026-12-09: Trial Intro (73 min). Pushback: no prices to homeowners ("Dave burned by early pricing"), quoting too rigid, FileMaker double entry. Ben tried to ask a question 3 times and was cut off. Pilot idea: 1 month, 2 dealers.
 - Next: pilot description + pricing (task due Dec 10), call Ben back (Dec 11), regroup early January.
+- 2026-12-14/15: follow-up email after demo sent (Olga).
+- 2026-12-16: Leon's pre-read questions for Rolltec saved (X3M best seller, price rules, fabrics, pilot dealers). Signing-day task done; next step moved to a January regroup call, booked for 2027-01-05.

@@ -28,3 +28,5 @@ pull: partial
 ## Timeline
 - 2026-12-09: Trial Intro with Leon (38 min, recorded). Liked buyer score, digital quote, auto drawings. Dropped the budget question at checkout at his ask.
 - Next: Carlo sends price ranges; Leon loads them; Carlo sends the link to 10 inquiries. Leon checks in Fri 2026-12-11 (task open).
+- 2026-12-11: check-in task done, no note. No activity on the deal since.
+- 2026-12-18: still no next step logged. Task for Leon due today: "They wait on our price ranges. Send them and propose a signing call day." **TO CONFIRM:** this conflicts with the Dec 9 summary, where Carlo sends the price ranges. 7 days quiet.

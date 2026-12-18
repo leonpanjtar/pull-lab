@@ -1,5 +1,12 @@
 # Sales Log
 
+Rollup as of 2026-12-18 (window 2026-12-12 to 12-18, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
+
+- **Standard 1 (Repeatable case study):** 1 why-now in a buyer's own words, the first in five weeks: KE Outdoor Design (email, 2026-12-15) "finalizing my 2027 marketing budget". No exact date; she then missed the call. 1 more in a Fathom summary only (Fluenet: new site in February, before the May to September season).
+- **Standard 3 (Pull):** 1 of 4 held first meetings (25%): SunSauna signed the link on the Trial Intro. Garden Build UK, Fluenet: no. Bastuspa: no notes yet. Bar: 60%.
+- **Standard 4 (Close rate):** December 2 won of 10 real (20%). Bar: 50%. 4 pulled deals open, each waiting on a step we owe.
+- **Standard 5 (Cycle time):** SunSauna 7 days (added Dec 4, won Dec 11). Bar: 14 days.
+
 Rollup as of 2026-12-11 (window 2026-12-05 to 12-11, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
 
 - **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words, fourth week running. 4 dates in rep or Fathom summaries (Designer Shade January launch, Rolltec March/April season, One Pool Jan 4 new hire, Plusgrad trial Dec 21), all pointing later, not now.
@@ -39,6 +46,11 @@ One row per call, newest first. "In their words" is only verbatim buyer text; a 
 
 | Date | Buyer | Pulled? | In their words | Fits case study? | Next step | Outcome | Cycle | Do differently |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | Patrik Andersson, Bastuspa (Pipedrive 3530, demo, Olga; from Tanja's outbound) | Not logged yet | email before: "A bit much here before Christmas but I could maybe squeeze in a meeting" (translated from Swedish) | Partly: saunas direct to Swedish homeowners, priced webshop; marketing spend unknown | Follow-up email due Dec 18 | Open | | Log his words and his date |
+| 2026-12-17 | [Simon Bloch Jensen, Fluenet](../deals/simon-fluenet/deal.md) (Trial Intro, 33 min, Olga) | No | not verbatim; new Shopify site live February 2027, ahead of May to September season (Fathom summary) | Partly: direct to homeowners plus a weak dealer network | Olga follows up late January | **Lost** "Wrong timing" (reopen date set) | | His February date is a real deadline: ask what has to be ready before it |
+| 2026-12-16 | [Peter Barr, Garden Build UK / SIPCO](../deals/peter-garden-build-uk/deal.md) (Trial Intro, 35 min, Olga) | No: follow-up date set by us | not verbatim; new lower-price "Smart range" in a saturated market (Fathom summary) | Partly: garden room kits to homeowners and trade | Follow-up Mon Dec 21 11:00 | Open | | Let him name the next step |
+| 2026-12-15 | [Tara Jordan, KE Outdoor Design](../deals/tara-ke-outdoor-design/deal.md) (email, then no-show) | **Yes** by email: asked cost and details | "send me over the cost and detail information as I am finalizing my 2027 marketing budget" | No: dealer network (Kedry pergolas) | Olga to reschedule | Lost "No show" Dec 17 | | Send the cost she asked for, then rebook |
+| 2026-12-11 | [Harri Huusko, SunSauna](../deals/harri-sunsauna/deal.md) (Trial Intro, 51 min, Olga) | **Yes**: signed the subscription link to start the 7-day trial | not verbatim; 120 to 140 inquiries a month, already has a 2D designer with auto quotes (Fathom summary) | v1.1 fits: direct to homeowners, spends on marketing (TikTok agency) | Trial Dec 14 to 21, decision call Dec 21 | **Won** $8,034 (Pipedrive); billing not checked (Stripe off) | 7 days | Ask what made them look now |
 | 2026-12-10 | Jan-Michel Winzer, Plusgrad (Pipedrive 3445, Trial Intro, 77 min, Olga) | Partial: set his own trial start, Dec 21 | not logged verbatim; 20 to 30 inquiries a month, ~20 hours a month on drawings (Fathom summary) | v1.1 partly: saunas direct to homeowners, no ads mentioned | Meeting Dec 16 09:00 with his IT partner | Open | | Ask what happens if it's not live by spring |
 | 2026-12-09 | [Luc Vranckx, X-Trading](../deals/luc-x-trading/deal.md) (Trial Intro, 25 min, Olga) | No: partners decide in 1 to 2 weeks | not logged verbatim | No: B2B | Check in Dec 21 | **Lost** "No decision" same day | | The January date from Tanja's call never came up |
 | 2026-12-09 | [Oleg Riabtsev, Rolltec](../deals/oleg-rolltec/deal.md) (Trial Intro, 73 min, Leon + Olga) | No | not verbatim; "no pilot before season, March/April 2027" (call note) | No: dealer network, no prices to homeowners | Pilot description + pricing; call Ben | Open | | Let Ben ask his question |
