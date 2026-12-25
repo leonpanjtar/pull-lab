@@ -27,4 +27,5 @@ pull: no
 
 ## Timeline
 - 2026-12-16: Trial Intro with Olga (35 min). Liked hiding the price from homeowners. Wants it to scale to a new patented product for 30 to 40 distributors.
-- Next: follow-up Mon 2026-12-21 11:00 with his directors' feedback.
+- Next (as of 2026-12-18): follow-up Mon 2026-12-21 11:00 with his directors' feedback.
+- 2026-12-21: follow-up call 11:00 with Olga held (marked done 12:19). No new note. Olga's follow-up email done Dec 23. Booked: "Peter Barr: SaleSqueze!™ Plan start" Jan 12, Close task Jan 14. **TO CONFIRM** who set the Jan 12 date.

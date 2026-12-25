@@ -33,3 +33,4 @@ pull: yes
 - 2026-12-10/11: quote opened 2 times.
 - 2026-12-15: Olga: "No response on pricing and terms, he wanted a month trial, and then when denied no response." **TO CONFIRM** whether the payment link went out.
 - 2026-12-18: task for Leon due today: answer the $1k/mo objection (one product line = up to 3 models in one configurator), propose a signing call before Dec 23, no discount.
+- 2026-12-21 to 23: three call tasks ("answer the $1k/mo point, propose signing call 23 Dec") marked done Dec 21 15:20, Dec 22 15:24, Dec 23 12:29. No note, no next step on the deal. **TO CONFIRM** whether Leon reached Lazaro.

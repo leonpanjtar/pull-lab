@@ -37,3 +37,8 @@ TO CONFIRM with Leon. Working proposal: the configurator is live and the custome
 - Paying customers at risk in SQ Hive (13): MEDIA CREW, New Timber Spaces, Nobaniq, OSS Containers, Pristine Patio, Rivasola, Royal Team Plus, Glass Extensions, Lusisol, SALU, Lakeland, Outdoor Modular Spaces, Brustor US. Fleet inquiries down 40% over 13 weeks (seasonal).
 - New customer: SunSauna (won 2026-12-11, trial to Dec 21).
 
+
+## 2026-12-25 update (SQ Hive to 2026-12-20; Stripe not connected)
+
+- Leaving in December: SALU Systems (Dec 19, €518, competitor, exit call held), Nobaniq (Dec 21, €499, "project stopped", no exit call), Royal Team Plus (Dec 26, €499, "built their own", no exit call). €1,516 a month. Sun Sauna also listed (Dec 21, price/budget), it never paid.
+- Paying customers at risk (12): New Timber Spaces, OSS Containers, Rivasola, AG Verandas (new: inquiries ~13 to 3 a week, renewal 2027-02-10), Glass Extensions, Lusisol, Lakeland, Outdoor Modular Spaces, Defro (new: inquiries ~6 to 0.5 a week), MEDIA CREW (renewal 2027-01-15), Brustor US, Royal Team Plus. Fleet inquiries down 44% over 13 weeks (seasonal).
