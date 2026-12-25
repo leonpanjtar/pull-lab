@@ -33,3 +33,4 @@ pull: partial
 - 2026-12-11: pilot proposal task (3 months, success goals, price, NDA) marked done.
 - 2026-12-16: "Follow up call with Dan on pilot proposal" marked done, no note. Nothing on Leon's calendar for Dec 16 or 17. **TO CONFIRM** it happened.
 - 2026-12-18: task open for Leon: "Call with Dan was due 16 Dec. Pilot close date is 24 Dec. Book a signing call on a named day before 23 Dec. No discount."
+- 2026-12-21 to 23: pilot tasks and the DealerHub "ask for a signing call day" task marked done together Dec 23 12:29. No note. "Herox DealerHub: call Dan, book signing day before 24 Dec" (due Dec 22) still open. Nothing on Leon's calendar. **TO CONFIRM** whether Leon spoke to Dan.

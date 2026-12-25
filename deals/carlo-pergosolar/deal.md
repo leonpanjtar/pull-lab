@@ -1,5 +1,5 @@
 ---
-stage: trial
+stage: former-trial
 pull: partial
 ---
 
@@ -30,3 +30,4 @@ pull: partial
 - Next: Carlo sends price ranges; Leon loads them; Carlo sends the link to 10 inquiries. Leon checks in Fri 2026-12-11 (task open).
 - 2026-12-11: check-in task done, no note. No activity on the deal since.
 - 2026-12-18: still no next step logged. Task for Leon due today: "They wait on our price ranges. Send them and propose a signing call day." **TO CONFIRM:** this conflicts with the Dec 9 summary, where Carlo sends the price ranges. 7 days quiet.
+- 2026-12-21: Leon's task "send price ranges, set signing day" done 10:49. Lost 15:20, "Not interested". No note on what Carlo said.

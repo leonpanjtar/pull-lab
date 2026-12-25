@@ -1,5 +1,12 @@
 # Sales Log
 
+Rollup as of 2026-12-25 (window 2026-12-19 to 12-25, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
+
+- **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words. Summaries only: Façade Shading B2C launch "early March" (Fathom), Hanson's internal tool "ready in March" (Olga's note of Richard's email).
+- **Standard 3 (Pull):** 0 of 1 held first meetings (Façade Shading). Bar: 60%.
+- **Standard 4 (Close rate):** December 1 won of 16 real (6%). SunSauna reversed from won to lost (budget). Bar: 50%.
+- **Standard 5 (Cycle time):** no deal closed. Bar: 14 days.
+
 Rollup as of 2026-12-18 (window 2026-12-12 to 12-18, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
 
 - **Standard 1 (Repeatable case study):** 1 why-now in a buyer's own words, the first in five weeks: KE Outdoor Design (email, 2026-12-15) "finalizing my 2027 marketing budget". No exact date; she then missed the call. 1 more in a Fathom summary only (Fluenet: new site in February, before the May to September season).
@@ -46,6 +53,10 @@ One row per call, newest first. "In their words" is only verbatim buyer text; a 
 
 | Date | Buyer | Pulled? | In their words | Fits case study? | Next step | Outcome | Cycle | Do differently |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | [Nick Lyes, FAÇADE Shading UK](../deals/nick-facade-shading-uk/deal.md) (first demo, 51 min, Leon + Olga) | No: we set the Jan 26 call and owe the proposal | not verbatim; B2C launch "early March" after a delay from January (Fathom summary) | Partly: new brand selling to homeowners first, then a trade dealer network | Proposal from Olga; call Jan 26 | Open, $12,804 | | Ask what has to be live before the March launch, and what happens if it isn't |
+| 2026-12-22 | Patrik Andersson, Bastuspa (Pipedrive 3530, follow-up, Olga) | Not logged | none | Partly | Follow-up email still open | Open | | Log his words |
+| 2026-12-21 | [Peter Barr, Garden Build UK / SIPCO](../deals/peter-garden-build-uk/deal.md) (follow-up, Olga) | Not logged: no new note | none | Partly | "Plan start" meeting Jan 12, Close task Jan 14 (who set the date: TO CONFIRM) | Open | | Write down who named the date |
+| 2026-12-21 | [Harri Huusko, SunSauna](../deals/harri-sunsauna/deal.md) (trial decision call, Olga; Konsta accepted) | No | not verbatim; "their budget is already minus 10k, so they decided to stick with what they have, 2d configurator until they recover" (Olga) | v1.1 fits on paper | none | **Lost** "Price too high / commitment" (was won Dec 11) | | Ask budget and why-now before the trial starts |
 | 2026-12-17 | Patrik Andersson, Bastuspa (Pipedrive 3530, demo, Olga; from Tanja's outbound) | Not logged yet | email before: "A bit much here before Christmas but I could maybe squeeze in a meeting" (translated from Swedish) | Partly: saunas direct to Swedish homeowners, priced webshop; marketing spend unknown | Follow-up email due Dec 18 | Open | | Log his words and his date |
 | 2026-12-17 | [Simon Bloch Jensen, Fluenet](../deals/simon-fluenet/deal.md) (Trial Intro, 33 min, Olga) | No | not verbatim; new Shopify site live February 2027, ahead of May to September season (Fathom summary) | Partly: direct to homeowners plus a weak dealer network | Olga follows up late January | **Lost** "Wrong timing" (reopen date set) | | His February date is a real deadline: ask what has to be ready before it |
 | 2026-12-16 | [Peter Barr, Garden Build UK / SIPCO](../deals/peter-garden-build-uk/deal.md) (Trial Intro, 35 min, Olga) | No: follow-up date set by us | not verbatim; new lower-price "Smart range" in a saturated market (Fathom summary) | Partly: garden room kits to homeowners and trade | Follow-up Mon Dec 21 11:00 | Open | | Let him name the next step |
