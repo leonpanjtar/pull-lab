@@ -1,5 +1,12 @@
 # Sales Log
 
+Rollup as of 2027-01-01 (window 2026-12-26 to 2027-01-01, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
+
+- **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words. Seventh week: 1 quote in 7 weeks. Gorilla Base asked for our go-live time, not a date of theirs.
+- **Standard 3 (Pull):** no first meetings held (holiday). 1 pull by email, in last week's window and counted here: Gorilla Base (Dec 22) asked for setup and ongoing costs. Bar: 60%.
+- **Standard 4 (Close rate):** December final 1 won of 16 real (6%). No closes Dec 26 to Jan 1. Bar: 50%.
+- **Standard 5 (Cycle time):** no deal closed. Bar: 14 days.
+
 Rollup as of 2026-12-25 (window 2026-12-19 to 12-25, Pipedrive, SQ Hive, Google Calendar; Stripe not connected; judgments by Claude, not AI Rob):
 
 - **Standard 1 (Repeatable case study):** 0 why-now with a date in buyers' own words. Summaries only: Façade Shading B2C launch "early March" (Fathom), Hanson's internal tool "ready in March" (Olga's note of Richard's email).
@@ -53,6 +60,7 @@ One row per call, newest first. "In their words" is only verbatim buyer text; a 
 
 | Date | Buyer | Pulled? | In their words | Fits case study? | Next step | Outcome | Cycle | Do differently |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | [James Fowler, Gorilla Base](../deals/james-gorilla-base/deal.md) (inbound email) | **Yes** by email: asked setup and ongoing costs and time to go live | "Please include the setup and ongoing costs, what's included, any extra costs for the showroom or CRM connection, and the expected time to go live." | v1.1 fits: garden rooms direct to homeowners, web and showroom | Demo Jan 13 (Olga). Reply with prices not logged | Open | | Send the price he asked for before the demo, and ask his date |
 | 2026-12-22 | [Nick Lyes, FAÇADE Shading UK](../deals/nick-facade-shading-uk/deal.md) (first demo, 51 min, Leon + Olga) | No: we set the Jan 26 call and owe the proposal | not verbatim; B2C launch "early March" after a delay from January (Fathom summary) | Partly: new brand selling to homeowners first, then a trade dealer network | Proposal from Olga; call Jan 26 | Open, $12,804 | | Ask what has to be live before the March launch, and what happens if it isn't |
 | 2026-12-22 | Patrik Andersson, Bastuspa (Pipedrive 3530, follow-up, Olga) | Not logged | none | Partly | Follow-up email still open | Open | | Log his words |
 | 2026-12-21 | [Peter Barr, Garden Build UK / SIPCO](../deals/peter-garden-build-uk/deal.md) (follow-up, Olga) | Not logged: no new note | none | Partly | "Plan start" meeting Jan 12, Close task Jan 14 (who set the date: TO CONFIRM) | Open | | Write down who named the date |

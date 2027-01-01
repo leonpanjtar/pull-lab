@@ -42,3 +42,12 @@ TO CONFIRM with Leon. Working proposal: the configurator is live and the custome
 
 - Leaving in December: SALU Systems (Dec 19, €518, competitor, exit call held), Nobaniq (Dec 21, €499, "project stopped", no exit call), Royal Team Plus (Dec 26, €499, "built their own", no exit call). €1,516 a month. Sun Sauna also listed (Dec 21, price/budget), it never paid.
 - Paying customers at risk (12): New Timber Spaces, OSS Containers, Rivasola, AG Verandas (new: inquiries ~13 to 3 a week, renewal 2027-02-10), Glass Extensions, Lusisol, Lakeland, Outdoor Modular Spaces, Defro (new: inquiries ~6 to 0.5 a week), MEDIA CREW (renewal 2027-01-15), Brustor US, Royal Team Plus. Fleet inquiries down 44% over 13 weeks (seasonal).
+
+## 2027-01-01 update (SQ Hive to 2026-12-27; Stripe not connected)
+
+- Stripe sign-in expired, fourth week with no MRR. Not a zero.
+- December churn final: SALU Systems, Nobaniq, Royal Team Plus, €1,516 a month. Only SALU had an exit call. SunSauna listed too, never paid.
+- Paying customers at risk (13): New Timber Spaces, OSS Containers, Rivasola, AG Verandas, Make Room Outside (new: 2 users down to 1), Lusisol, Lakeland, Outdoor Modular Spaces, Sonne Ins Haus (new: inquiries ~3 a week to 0), Defro, MEDIA CREW, Brustor US, Glass Extensions. Royal Team Plus has left the list.
+- Renewals soon: MEDIA CREW 2027-01-15 (no answer on WhatsApp or email), AG Verandas 2027-02-10, Lusisol 2027-02-27.
+- Brustor US still weighing Salsita CPQ (call note Dec 17). Fleet inquiries down ~50% over 13 weeks (seasonal).
+- Šraml (existing customer): DealerHub "more info and plan" meeting Dec 29 with Eva and Tilen. No note logged.

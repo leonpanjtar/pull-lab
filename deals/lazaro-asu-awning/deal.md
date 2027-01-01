@@ -34,3 +34,4 @@ pull: yes
 - 2026-12-15: Olga: "No response on pricing and terms, he wanted a month trial, and then when denied no response." **TO CONFIRM** whether the payment link went out.
 - 2026-12-18: task for Leon due today: answer the $1k/mo objection (one product line = up to 3 models in one configurator), propose a signing call before Dec 23, no discount.
 - 2026-12-21 to 23: three call tasks ("answer the $1k/mo point, propose signing call 23 Dec") marked done Dec 21 15:20, Dec 22 15:24, Dec 23 12:29. No note, no next step on the deal. **TO CONFIRM** whether Leon reached Lazaro.
+- 2026-12-30: "ASU Awning: email try 3 (Spanish)" task created for Leon, send from Jan 11: "Hola Lazaro, preparé la demo con 2 o 3 de tus productos. ¿Te va bien verla 15 minutos el viernes por la mañana?" No reply from Lazaro logged. **TO CONFIRM** tries 1 and 2 went out.
